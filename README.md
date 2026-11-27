@@ -24,7 +24,7 @@ $$
 D_s^+ \rightarrow K^+\,B(\rightarrow K^- \pi^+)
 $$
 
-Because these pathways are experimentally indistinguishable, their complex quantum-mechanical decay amplitudes add coherently before squaring, producing constructive and destructive interference patterns across the phase space—analogous to Young's double-slit experiment.
+Because these pathways are experimentally indistinguishable, their complex quantum-mechanical decay amplitudes add coherently before squaring, producing constructive and destructive interference patterns across the phase space.
 
 ### The Dalitz Plot
 
